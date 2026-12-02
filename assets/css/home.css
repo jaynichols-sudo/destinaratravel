@@ -110,7 +110,7 @@ nav.scrolled .nav-logo-text{color:var(--color-dark)}
 nav.scrolled .nav-links > li > a{color:var(--color-text)}
 nav.scrolled .nav-links > li > a:hover{background:rgba(13,92,92,.08);color:var(--color-primary)}
 .nav-right{display:flex;align-items:center;gap:12px;margin-left:auto;flex-shrink:0}
-.nav-cta{background:var(--color-accent)!important;color:white!important;padding:10px 22px!important;border-radius:25px!important;font-weight:600!important;transition:all var(--transition)!importantwhite-space:nowrap;}
+.nav-cta{background:var(--color-accent)!important;color:#1a1a2e!important;padding:10px 22px!important;border-radius:25px!important;font-weight:600!important;transition:all var(--transition)!important;white-space:nowrap;}
 .nav-cta:hover{background:var(--color-accent-light)!important;transform:translateY(-1px);box-shadow:0 4px 12px rgba(196,149,107,.4)!important}
 .hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;flex-shrink:0}
 .hamburger span{display:block;width:24px;height:2px;background:#fff;border-radius:2px;transition:all .3s}
@@ -142,7 +142,7 @@ nav.scrolled .hamburger span{background:var(--color-dark)}
 .hero p{font-size:1.15rem;color:rgba(255,255,255,0.8);max-width:540px;margin-bottom:36px;line-height:1.7;opacity:0;transform:translateY(30px)}
 .hero-buttons{display:flex;gap:16px;flex-wrap:wrap;opacity:0;transform:translateY(30px)}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:50px;font-size:0.95rem;font-weight:600;text-decoration:none;transition:all var(--transition);cursor:pointer;border:none;font-family:var(--font-body)}
-.btn-primary{background:var(--color-accent);color:var(--color-white)}
+.btn-primary{background:var(--color-accent);color:#1a1a2e}
 .btn-primary:hover{background:var(--color-accent-light);transform:translateY(-3px);box-shadow:0 10px 30px rgba(201,149,107,0.4)}
 .btn-outline{background:transparent;color:var(--color-white);border:2px solid rgba(255,255,255,0.3)}
 .btn-outline:hover{border-color:var(--color-white);background:rgba(255,255,255,0.1);transform:translateY(-3px)}
