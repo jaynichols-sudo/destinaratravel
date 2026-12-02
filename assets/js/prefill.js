@@ -1,4 +1,4 @@
-/* Prefills the consultation form from the query string, e.g. /consultation.html?interest=nyawa */
+/* Prefills the consultation form from the query string, e.g. /consultation?interest=nyawa */
 (function () {
   var params = new URLSearchParams(window.location.search);
   var interest = (params.get('interest') || params.get('destination') || '').toLowerCase().trim();
