@@ -60,9 +60,10 @@
     .article-hero .hero-bg {
       position: absolute; inset: 0;
       background-image: url('/assets/img/photo-1613395877344-13d4a8e0d49e-0055037b.jpg');
+      background-image: image-set(url('/assets/img/photo-1613395877344-13d4a8e0d49e-0055037b-1440.webp') type('image/webp'),url('/assets/img/photo-1613395877344-13d4a8e0d49e-0055037b.jpg') type('image/jpeg'));
       background-size: cover; background-position: center;
-      opacity: 0.28; z-index: 0;
-    }
+      opacity: 0.28; z-index: 0}@media(max-width:768px){.article-hero .hero-bg{
+      background-image: image-set(url('/assets/img/photo-1613395877344-13d4a8e0d49e-0055037b-800.webp') type('image/webp'),url('/assets/img/photo-1613395877344-13d4a8e0d49e-0055037b.jpg') type('image/jpeg'))}}
     .hero-content { position: relative; z-index: 1; max-width: 760px; }
     .article-label {
       display: inline-block; background: var(--gold); color: var(--navy);
@@ -178,7 +179,7 @@
 
 <nav class="main-nav" id="mainNav">
   <a href="/" class="nav-logo">
-    <img src="/assets/img/destinara-logo-420.png" alt="Destinara Travel" width="420" height="420" data-ar decoding="async" loading="lazy">
+    <img src="/assets/img/destinara-logo-120.png" alt="Destinara Travel" width="420" height="420" data-ar decoding="async" loading="eager" srcset="/assets/img/destinara-logo-120.webp 120w" sizes="36px">
     <span>Destinara Travel</span>
   </a>
   <ul class="nav-links">

@@ -693,7 +693,7 @@ a.calendar-card{display:block;text-decoration:none;color:inherit}
 
 /* SEARCH WIDGET SECTION */
 .search-section{background:var(--color-dark);padding:48px 0 52px;position:relative}
-.search-section::before{content:'';position:absolute;inset:0;background:url('/assets/img/photo-1502920917128-1aa500764cbd-f9ea7ec9.jpg') center/cover;opacity:0.12;pointer-events:none}
+.search-section::before{content:'';position:absolute;inset:0;background:url('/assets/img/photo-1502920917128-1aa500764cbd-f9ea7ec9.jpg') center/cover;background:image-set(url('/assets/img/photo-1502920917128-1aa500764cbd-f9ea7ec9-1600.webp') type('image/webp'),url('/assets/img/photo-1502920917128-1aa500764cbd-f9ea7ec9.jpg') type('image/jpeg')) center/cover;opacity:0.12;pointer-events:none}@media(max-width:768px){.search-section::before{background:image-set(url('/assets/img/photo-1502920917128-1aa500764cbd-f9ea7ec9-800.webp') type('image/webp'),url('/assets/img/photo-1502920917128-1aa500764cbd-f9ea7ec9.jpg') type('image/jpeg')) center/cover}}
 .search-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:0 24px}
 .search-eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .search-eyebrow span{display:inline-block;width:32px;height:2px;background:var(--color-accent)}
