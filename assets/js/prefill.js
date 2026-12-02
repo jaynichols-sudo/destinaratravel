@@ -4,6 +4,18 @@
   var interest = (params.get('interest') || params.get('destination') || '').toLowerCase().trim();
   if (!interest) return;
   var known = {
+    'palm-springs': { destination: 'Palm Springs, California' },
+    finland: { destination: 'Finland' },
+    malta: { destination: 'Malta' },
+    'st-thomas-st-john': { destination: 'St. Thomas & St. John, U.S. Virgin Islands' },
+    'amandari-ubud': {
+      destination: 'Amandari, Ubud, Bali',
+      details: 'I would like to ask about the Amandari Stay 3, Pay 2 offer (stays booked and traveled by March 31, 2027).'
+    },
+    'india-wellness': {
+      destination: 'India',
+      details: 'I am interested in a wellness or retreat-style journey in India.'
+    },
     nyawa: {
       destination: 'nyawa Private Retreat Villas, Bali',
       details: 'I am interested in staying at nyawa Private Retreat Villas in Bali.'
