@@ -133,6 +133,8 @@ nav.scrolled .hamburger span{background:var(--color-dark)}
 .hero-bg{position:absolute;inset:0}
 .hero-bg-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.5s ease-in-out}
 .hero-bg-slide.active{opacity:1}
+.hero-bg-slide:first-child{background-image:url('/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-1600.webp')}
+@media (max-width:768px){.hero-bg-slide:first-child{background-image:url('/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-800.webp')}}
 
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,26,46,0.7) 0%,rgba(15,118,110,0.3) 100%)}
 .hero-content{position:relative;z-index:2;max-width:800px;padding-top:80px}
