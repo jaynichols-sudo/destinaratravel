@@ -551,6 +551,12 @@
           <priority>0.6</priority>
     </url>
     <url>
+          <loc>https://www.destinaratravel.com/newsletter/january-2027</loc>
+          <lastmod>2026-12-20</lastmod>
+          <changefreq>yearly</changefreq>
+          <priority>0.5</priority>
+    </url>
+    <url>
           <loc>https://www.destinaratravel.com/newsletter/december-2026</loc>
           <lastmod>2026-12-01</lastmod>
           <changefreq>yearly</changefreq>
