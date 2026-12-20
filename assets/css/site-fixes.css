@@ -1,0 +1,125 @@
+/* Shared audit fixes: layout, contrast, links, honeypot, tables. */
+
+/* Keep breadcrumbs below the fixed header on small screens. */
+@media (max-width: 900px) {
+  .breadcrumb {
+    padding-top: 5.75rem !important;
+    position: relative;
+    z-index: 1;
+  }
+}
+
+/* Inline body links: underline and keep readable contrast. */
+main p a:not(.btn-primary):not(.btn-outline):not(.btn):not(.cta-btn):not(.nav-cta):not(.sticky-cta):not(.hero-cta):not(.wu-btn),
+main li a:not(.btn-primary):not(.btn-outline):not(.cta-btn),
+article p a,
+article li a,
+.article-body p a,
+.article-body li a,
+.article-container p a,
+.article-container li a,
+.nl-body a,
+.content p a,
+.content li a,
+.tos-wrap a,
+.overview-text a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  color: #0D5C5C;
+}
+
+/* Footer links: gold-text was forcing #C4956B on #0A4A4A (~3.75:1). */
+footer a,
+footer .footer-links a,
+.footer-links a {
+  color: #F0DCC4 !important;
+}
+footer .footer-newsletter p,
+footer .footer-newsletter > p,
+footer > p {
+  color: #F0DCC4 !important;
+  opacity: 1 !important;
+}
+.breadcrumb a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+/* Privacy Policy last-updated line. */
+.page-header p {
+  color: #F0DCC4 !important;
+  opacity: 1 !important;
+}
+
+/* Destinations featured cards on the dark section. */
+.dest-card p,
+.destinations .section-subtitle {
+  color: rgba(255, 255, 255, 0.88) !important;
+}
+
+/* Coming soon button: dark text on the warm button. */
+body .btn {
+  color: #1a1a2e !important;
+}
+
+/* Thank-you confirmation button must stay light on teal. */
+.confirm-card .btn-primary {
+  color: #fff !important;
+  background: #0D5C5C !important;
+}
+.confirm-card .btn-primary:hover {
+  color: #fff !important;
+  background: #0A4A4A !important;
+}
+
+/* Honeypot: hidden from assistive tech, still fillable by bots. */
+.hp-wrap {
+  position: absolute !important;
+  left: -10000px !important;
+  top: auto !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+}
+
+/* Keyboard-accessible horizontal table scroll. */
+.table-wrap,
+.compare-table,
+.season-table,
+.date-table {
+  max-width: 100%;
+}
+.table-wrap:focus,
+.compare-table:focus,
+.season-table:focus,
+.date-table:focus {
+  outline: 3px solid #C4956B;
+  outline-offset: 2px;
+}
+
+/* Thank-you page header alignment with the rest of the site. */
+body.thank-you-page {
+  padding-top: 0;
+}
+body.thank-you-page nav {
+  background: rgba(255, 255, 255, 0.96) !important;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  padding: 10px 0 !important;
+}
+body.thank-you-page .nav-logo-text {
+  color: #0A4A4A !important;
+  text-decoration: none !important;
+}
+body.thank-you-page .nav-logo {
+  text-decoration: none !important;
+}
+body.thank-you-page .nav-links > li > a {
+  color: #2c2c2c !important;
+}
+body.thank-you-page .hamburger span {
+  background: #0A4A4A !important;
+}
+body.thank-you-page .confirm-section {
+  padding-top: 7rem;
+}
