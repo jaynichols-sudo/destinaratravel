@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
           <loc>https://www.destinaratravel.com/</loc>
-          <lastmod>2026-12-01</lastmod>
+          <lastmod>2026-12-20</lastmod>
           <changefreq>weekly</changefreq>
           <priority>1.0</priority>
     </url>
@@ -368,7 +368,7 @@
     </url>
     <url>
           <loc>https://www.destinaratravel.com/blog/honeymoon-destinations-2026</loc>
-          <lastmod>2026-12-01</lastmod>
+          <lastmod>2026-12-20</lastmod>
           <changefreq>monthly</changefreq>
           <priority>0.7</priority>
     </url>
@@ -387,15 +387,9 @@
 
   <url>
     <loc>https://www.destinaratravel.com/blog/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.destinaratravel.com/thank-you</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.destinaratravel.com/blog/river-cruise-vs-ocean-cruise</loc>
@@ -442,7 +436,7 @@
   </url>
   <url>
     <loc>https://www.destinaratravel.com/blog/japan-cherry-blossom-season</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -466,7 +460,7 @@
     </url>
     <url>
           <loc>https://www.destinaratravel.com/blog/europe-summer-2026</loc>
-          <lastmod>2026-12-01</lastmod>
+          <lastmod>2026-12-20</lastmod>
           <changefreq>monthly</changefreq>
           <priority>0.6</priority>
     </url>
@@ -518,7 +512,7 @@
   <url><loc>https://www.destinaratravel.com/vip-sports-trips</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.destinaratravel.com/consultation</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.destinaratravel.com/reviews</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.destinaratravel.com/gallery</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.destinaratravel.com/gallery</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url>
           <loc>https://www.destinaratravel.com/gift-cards</loc>
           <lastmod>2026-12-01</lastmod>
@@ -546,7 +540,7 @@
     </url>
     <url>
           <loc>https://www.destinaratravel.com/newsletter/</loc>
-          <lastmod>2026-12-01</lastmod>
+          <lastmod>2026-12-20</lastmod>
           <changefreq>monthly</changefreq>
           <priority>0.6</priority>
     </url>
