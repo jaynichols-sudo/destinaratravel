@@ -123,3 +123,10 @@ body.thank-you-page .hamburger span {
 body.thank-you-page .confirm-section {
   padding-top: 7rem;
 }
+body.thank-you-page #cookieBanner {
+  min-height: 88px;
+  font-family: Inter, system-ui, sans-serif;
+}
+body.thank-you-page #cookie-banner {
+  display: none !important;
+}
