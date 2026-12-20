@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <link rel="preload" as="image" href="/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-800.webp" type="image/webp" media="(max-width: 768px)" fetchpriority="high">
-<link rel="preload" as="image" href="/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-1600.webp" type="image/webp" media="(min-width: 769px)" fetchpriority="high">
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,8 +10,8 @@
     <meta name="description" content="Destinara Travel designs personalized luxury journeys, curated itineraries, cruise planning, and concierge service from Greensboro, NC.">
     <link rel="canonical" href="https://www.destinaratravel.com/">
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-    <link rel="icon" type="image/png" href="/destinara-logo.png">
-    <link rel="apple-touch-icon" href="/destinara-logo.png">
+    <link rel="icon" type="image/png" href="/assets/img/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
         <meta name="theme-color" content="#0D5C5C">
         <meta name="author" content="Jay &amp; Elizabeth Nichols, Destinara Travel">
         <meta name="geo.region" content="US-NC">
@@ -28,20 +27,29 @@
     <meta name="twitter:title" content="Destinara Travel | Luxury Curated Journeys & Concierge Travel Services">
     <meta name="twitter:description" content="Destinara Travel crafts personalized luxury travel experiences, from curated itineraries and cruise planning to concierge services. Based in Greensboro, NC.">
             <meta name="twitter:image" content="https://www.destinaratravel.com/assets/img/photo-1507525428034-b723cf961d3e-aa86893f.jpg">
-  <!-- Google Analytics 4 (replace G-5EGZJEV75V with your Measurement ID) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGZJEV75V"></script>
+  <!-- Google Analytics 4 -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-5EGZJEV75V');
+    function loadGA(){
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-5EGZJEV75V';
+      s.async = true;
+      document.head.appendChild(s);
+    }
+    if (document.readyState === 'complete') loadGA();
+    else window.addEventListener('load', loadGA);
   </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="/assets/css/home.css?v=20261220c">
+<link rel="stylesheet" href="/assets/css/home.css?v=20261220f">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","@id":"https://www.destinaratravel.com/#agency","name":"Destinara Travel","url":"https://www.destinaratravel.com","description":"Curated luxury travel experiences including cruises, resort vacations, honeymoons, and group travel.","logo":{"@type":"ImageObject","url":"https://www.destinaratravel.com/destinara-logo.png","width":1024,"height":1024},"image":"https://www.destinaratravel.com/destinara-logo.png","telephone":"+19193486268","email":"info@destinaratravel.com","address":{"@type":"PostalAddress","addressLocality":"Greensboro","addressRegion":"NC","postalCode":"27406","addressCountry":"US"},"sameAs":["https://instagram.com/destinara.travel","https://facebook.com/DestinaraTravel","https://tiktok.com/@destinaratravel","https://linkedin.com/company/destinara-travel"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you offer travel insurance?","acceptedAnswer":{"@type":"Answer","text":"Yes. We can help arrange travel insurance through Faye and Allianz. We'll go over the options with you when you book a free consultation."}},{"@type":"Question","name":"How is booking with Destinara different from booking online?","acceptedAnswer":{"@type":"Answer","text":"When you book through Destinara, you get a dedicated travel advisor who handles every detail. We have access to exclusive deals, complimentary upgrades, resort credits, and VIP amenities that you simply can't get by booking directly online."}},{"@type":"Question","name":"Do you charge a fee for your services?","acceptedAnswer":{"@type":"Answer","text":"Our planning fees vary depending on the complexity of your trip. Many of our cruise and resort bookings include our services at no additional cost. For custom itineraries, a modest planning fee may apply. We'll always be transparent about fees upfront."}},{"@type":"Question","name":"Can I still earn hotel loyalty points when booking through you?","acceptedAnswer":{"@type":"Answer","text":"Absolutely! We are loyalty-points friendly. You can continue to earn and redeem your existing hotel loyalty points, airline miles, and elite status benefits when you book through Destinara."}},{"@type":"Question","name":"How far in advance should I book my trip?","acceptedAnswer":{"@type":"Answer","text":"We recommend booking 6–12 months in advance for peak-season destinations, cruises, and popular resort stays. For off-peak travel, 3–6 months is typically sufficient."}},{"@type":"Question","name":"What types of trips do you specialize in?","acceptedAnswer":{"@type":"Answer","text":"We specialize in luxury cruises (ocean and river), resort vacations, honeymoons, group trips, adventure travel, family vacations, and solo travel experiences."}},{"@type":"Question","name":"What happens if I need to cancel or change my trip?","acceptedAnswer":{"@type":"Answer","text":"We'll work with you and our travel partners to make cancellations or modifications as smooth as possible. Having a personal travel advisor means we advocate for you every step of the way."}},{"@type":"Question","name":"Do you handle passport and visa requirements?","acceptedAnswer":{"@type":"Answer","text":"We'll advise you on passport and visa requirements for every destination in your itinerary and can guide you through the application process to ensure all documents are in order before departure."}}]}</script>
@@ -50,7 +58,7 @@
 
 
 <style id="footer-fix">footer{background:#0A4A4A!important;color:rgba(255,255,255,.85)!important;padding:44px 20px 30px!important;text-align:center}footer>p{color:rgba(255,255,255,.85)!important;opacity:1!important;font-size:.85rem;margin:0 0 12px}footer .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;max-width:960px;margin:0 auto}footer .footer-links a{color:#F0DCC4!important;text-decoration:none;display:inline!important;padding:0!important;font-size:.875rem!important;font-weight:500;white-space:normal}footer .footer-links a:hover{text-decoration:underline}footer .footer-newsletter h3{color:#fff!important}footer .footer-newsletter p{color:rgba(255,255,255,.85)!important}footer .footer-newsletter button,.nl-form button,form[data-newsletter] button{background:#C4956B!important;color:#1a1a2e!important}#cookieBanner a{color:#E3C9A0!important}:where(img[data-ar]){height:auto}@media(max-width:768px){.sticky-cta{right:auto!important;left:16px!important;bottom:16px!important;padding:12px 18px!important;font-size:.88rem!important}}</style><style id="gold-contrast">.btn-primary,.btn-accent,.cta-btn,.nudge-btn,.exp-btn,.sticky-cta,.nav-cta,.blog-category,.section-num,.article-category,.category-badge,.hero-news-tag,.dest-tab.active,.dest-exp-tag.tag-popular,.calendar-badge,.plan-step-num,.step-num,.card-badge,.cat-badge,.nl-form button,form[data-newsletter] button,button[type=submit][style*="--color-accent"]{color:#1a1a2e!important}.btn-primary:hover,.btn-accent:hover,.cta-btn:hover,.exp-btn:hover,.sticky-cta:hover{color:#1a1a2e!important}</style>
-<style id="hero-perf">@media(max-width:768px){#hero .hero-bg-slide:first-child{background-image:url('/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-800.webp')!important}#pageLoader{display:none!important}}.hero .hero-badge,.hero h1,.hero p,.hero-buttons{opacity:1!important;animation:heroRise .7s ease-out both}@keyframes heroRise{from{transform:translateY(18px)}to{transform:none}}@media(prefers-reduced-motion:reduce){#pageLoader{display:none!important}.hero .hero-badge,.hero h1,.hero p,.hero-buttons{animation:none}}</style>
+<style id="hero-perf">@media(min-width:769px){#hero .hero-bg-slide:first-child{background-image:url('/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-1600.webp')}}@media(max-width:768px){#hero .hero-bg-slide:first-child{background-image:url('/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-800.webp')!important}#pageLoader{display:none!important}}.hero .hero-badge,.hero h1,.hero p,.hero-buttons{opacity:1!important;animation:heroRise .7s ease-out both}@keyframes heroRise{from{transform:translateY(18px)}to{transform:none}}@media(prefers-reduced-motion:reduce){#pageLoader{display:none!important}.hero .hero-badge,.hero h1,.hero p,.hero-buttons{animation:none}}</style>
 <style id="gold-text">:root{--gold-ink:#8A6139;--gold-on-dark:#F0DCC4}
 .section-label,.section-eyebrow,.calendar-temp,.tooltip-cta,.tool-card-link,.brand-tagline,.card-tagline,.review-stars,.tip-label,.tip-box strong,.author-title,.role,.nl-meta,.se-category-label,.dest-cat-heading,.section-eyebrow,.exp-card .who,.faye-highlight h3,.faye-highlight a,.breadcrumb a,.blog-meta .dot,.verdict-maybe h3,[style*="color:var(--color-accent"],[style*="color: var(--color-accent"],[style*="color:#C4956B"],[style*="color: #C4956B"],[style*="color:#B07A45"],[style*="color: #B07A45"],[style*="color:#A87B52"]{color:var(--gold-ink)!important}
 .about-outline{}
@@ -157,7 +165,7 @@
 <main id="main-content">
     <section class="hero" id="hero">
 <div class="hero-bg">
-<div class="hero-bg-slide active" data-loc="Positano, Amalfi Coast, Italy" style="background-image:url('/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-1600.webp')"></div>
+<div class="hero-bg-slide active" data-loc="Positano, Amalfi Coast, Italy" data-bg="/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-1600.webp" data-bg-sm="/assets/img/photo-1583844056361-4418a8f2a985-b716d9a6-800.webp"></div>
 <div class="hero-bg-slide" data-loc="nyawa Private Retreat Villas, Tabanan, Bali" data-link="/nyawa-villas-bali" data-bg="/assets/img/nyawa/night-pool-1600.webp" data-bg-sm="/assets/img/nyawa/night-pool-800.webp"></div>
 <div class="hero-bg-slide" data-loc="Oia, Santorini, Greece" data-bg="/assets/img/photo-1719607526486-96f27a995fcc-56c88be4-1600.webp" data-bg-sm="/assets/img/photo-1719607526486-96f27a995fcc-56c88be4-800.webp"></div>
 <div class="hero-bg-slide" data-loc="Bora Bora, French Polynesia" data-bg="/assets/img/photo-1738762932370-468a90e0ff68-058af9e6-1600.webp" data-bg-sm="/assets/img/photo-1738762932370-468a90e0ff68-058af9e6-800.webp"></div>
@@ -1156,7 +1164,10 @@ function animateHero() {
 let currentSlide = 0;
 const slides = document.querySelectorAll('.hero-bg-slide');
 function loadSlide(i){var s=slides[i]; if(s && s.dataset && s.dataset.bg){ var b=(window.innerWidth<=768&&s.dataset.bgSm)?s.dataset.bgSm:s.dataset.bg; s.style.backgroundImage="url('"+b+"')"; delete s.dataset.bg; }}
-loadSlide(0); loadSlide(1);
+loadSlide(0);
+function loadNextHeroSlide(){ loadSlide(1); }
+if ('requestIdleCallback' in window) requestIdleCallback(loadNextHeroSlide, {timeout: 3000});
+else window.addEventListener('load', loadNextHeroSlide);
 setInterval(() => { if(slides.length===0)return;
   slides[currentSlide].classList.remove('active');
   currentSlide = (currentSlide + 1) % slides.length;
