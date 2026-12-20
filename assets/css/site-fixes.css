@@ -130,3 +130,12 @@ body.thank-you-page #cookieBanner {
 body.thank-you-page #cookie-banner {
   display: none !important;
 }
+body.thank-you-page,
+body.thank-you-page .confirm-card p,
+body.thank-you-page .cta-group a {
+  font-family: Inter, "Inter Fallback", system-ui, sans-serif;
+}
+body.thank-you-page .confirm-card h1,
+body.thank-you-page .nav-logo-text {
+  font-family: "Playfair Display", "Playfair Fallback", Georgia, serif;
+}

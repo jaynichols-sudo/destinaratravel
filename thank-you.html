@@ -30,9 +30,11 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=optional"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=optional" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=optional"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=optional">
 
   <style>
+    @font-face{font-family:"Inter Fallback";src:local("Arial");size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+    @font-face{font-family:"Playfair Fallback";src:local("Georgia");size-adjust:112%;ascent-override:95%;descent-override:25%;line-gap-override:0%}
     :root {
       --color-primary: #0D5C5C;
       --color-accent: #C4956B;
@@ -42,9 +44,9 @@
       --color-text: #2c2c2c;
       --color-text-light: #4b5563;
       --color-white: #ffffff;
-      --font-heading: 'Playfair Display', serif;
-      --font-display: 'Playfair Display', serif;
-      --font-body: 'Inter', sans-serif;
+      --font-heading: 'Playfair Display', 'Playfair Fallback', Georgia, serif;
+      --font-display: 'Playfair Display', 'Playfair Fallback', Georgia, serif;
+      --font-body: 'Inter', 'Inter Fallback', system-ui, sans-serif;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: var(--font-body); background: var(--color-bg); color: var(--color-text); min-height: 100vh; display: flex; flex-direction: column; }
@@ -107,7 +109,7 @@
 .ticker-item .num{color:var(--gold-on-dark)!important}
 .st-visit,.disney-card .card-subtitle,.disney-card .feature-tag,.disney-card .card-cta{color:var(--gold-on-dark)!important}
 </style>
-<link rel="stylesheet" href="/assets/css/site-fixes.css?v=20261220c">
+<link rel="stylesheet" href="/assets/css/site-fixes.css?v=20261220d">
 <style>
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:16px 0;transition:all .4s;background:transparent}
