@@ -1,0 +1,4 @@
+# Apex to www. HTTP to HTTPS is handled by Cloudflare SSL first, so a
+# request to http://destinaratravel.com may still take two hops.
+https://destinaratravel.com/* https://www.destinaratravel.com/:splat 301
+http://destinaratravel.com/* https://www.destinaratravel.com/:splat 301

@@ -10,10 +10,22 @@ export async function onRequestPost(context) {
   };
 
   try {
-    const body = await request.json();
+    let body;
+    try {
+      body = await request.json();
+    } catch (err) {
+      return new Response(JSON.stringify({ error: 'Request body must be JSON' }), {
+        status: 400, headers: corsHeaders,
+      });
+    }
+    if (!body || typeof body !== 'object' || Array.isArray(body)) {
+      return new Response(JSON.stringify({ error: 'Request body must be a JSON object' }), {
+        status: 400, headers: corsHeaders,
+      });
+    }
     const { destination, duration, travelers, style, budget } = body;
 
-    if (!destination) {
+    if (!destination || typeof destination !== 'string' || !destination.trim()) {
       return new Response(JSON.stringify({ error: 'Destination is required' }), {
         status: 400, headers: corsHeaders,
       });
