@@ -24,7 +24,7 @@
   var pick = known[interest];
   var label = pick ? pick.destination : interest.replace(/[^a-z0-9 ,&'-]/g, ' ').replace(/\s+/g, ' ').slice(0, 80);
   if (!label) return;
-  var form = document.querySelector('form[action*="formsubmit.co"] [name="Destinations"]');
+  var form = document.querySelector('form[data-inquiry] [name="Destinations"]');
   form = form ? form.form : null;
   if (!form) return;
   var dest = form.elements['Destinations'];

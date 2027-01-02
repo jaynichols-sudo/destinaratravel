@@ -60,9 +60,9 @@ GIFT_MAIN = '''<section id="main-content" class="page-hero" style="background:li
 <div style="max-width:640px;margin:0 auto;background:#fff;border-radius:16px;padding:36px;box-shadow:0 10px 30px rgba(0,0,0,.08)">
 <h2 style="font-family:var(--font-display);color:var(--color-primary,#0D5C5C);font-size:1.6rem;text-align:center;margin:0 0 6px">Request a Gift Card</h2>
 <p style="text-align:center;color:#666;margin:0 0 24px">Tell us a few details and we&rsquo;ll be in touch within one business day to arrange it.</p>
-<form action="https://formsubmit.co/info@destinaratravel.com" method="POST">
+<form action="/api/inquiry" method="POST" data-inquiry>
 <input type="hidden" name="_subject" value="New Gift Card request &mdash; Destinara Travel">
-<input type="hidden" name="_next" value="https://destinaratravel.com/thank-you.html">
+<input type="hidden" name="_next" value="/thank-you">
 <input type="hidden" name="_captcha" value="false">
 <input type="text" name="_honey" style="display:none">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
