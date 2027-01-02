@@ -2,3 +2,9 @@
 # request to http://destinaratravel.com may still take two hops.
 https://destinaratravel.com/* https://www.destinaratravel.com/:splat 301
 http://destinaratravel.com/* https://www.destinaratravel.com/:splat 301
+
+# Renamed articles (January 2027)
+/blog/europe-summer-2026 /blog/europe-summer-2027 301
+/blog/europe-summer-2026.html /blog/europe-summer-2027 301
+/blog/honeymoon-destinations-2026 /blog/honeymoon-destinations-2027 301
+/blog/honeymoon-destinations-2026.html /blog/honeymoon-destinations-2027 301
