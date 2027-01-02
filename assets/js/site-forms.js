@@ -19,6 +19,7 @@
   var SEND_TIMEOUT_MS = 20000;
   var TYPEFORM_ID = 'Zdxq4pOs';
   var TYPEFORM_SCRIPT = 'https://embed.typeform.com/next/embed.js';
+  var TYPEFORM_STYLE = 'https://embed.typeform.com/next/css/popup.css';
 
   /* ---------- Inquiry forms ---------- */
 
@@ -175,11 +176,26 @@
       waiting = [];
       for (var i = 0; i < list.length; i++) list[i](ok);
     }
+    // The popup needs both Typeform's script and its stylesheet. If either
+    // fails to load, the plain link is used instead.
+    var pending = 2;
+    function part(ok) {
+      if (scriptState !== 'loading') return;
+      if (!ok) return finish(false);
+      pending -= 1;
+      if (pending === 0) finish(!!(window.tf && typeof window.tf.createPopup === 'function'));
+    }
+    var style = document.createElement('link');
+    style.rel = 'stylesheet';
+    style.href = TYPEFORM_STYLE;
+    style.onload = function () { part(true); };
+    style.onerror = function () { part(false); };
+    document.head.appendChild(style);
     var script = document.createElement('script');
     script.src = TYPEFORM_SCRIPT;
     script.async = true;
-    script.onload = function () { finish(!!(window.tf && typeof window.tf.createPopup === 'function')); };
-    script.onerror = function () { finish(false); };
+    script.onload = function () { part(true); };
+    script.onerror = function () { part(false); };
     document.head.appendChild(script);
     setTimeout(function () { if (scriptState === 'loading') finish(false); }, 8000);
   }
