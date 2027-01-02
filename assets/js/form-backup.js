@@ -1,6 +1,7 @@
-/* Sends a backup copy of each FormSubmit form to /api/inquiry before the
-   browser posts to FormSubmit. Durable storage starts when the
-   INQUIRY_WEBHOOK environment variable is set on the Cloudflare Pages project. */
+/* Retired January 2027. No page loads this file any more: forms are handled
+   by /assets/js/site-forms.js and submit to /api/inquiry directly. It is kept
+   only for copies of older pages still held in a browser or edge cache, whose
+   forms pointed at the old third-party form service, and can be deleted later. */
 (function () {
   function isDestinaraForm(form) {
     if (!form || !form.getAttribute) return false;
